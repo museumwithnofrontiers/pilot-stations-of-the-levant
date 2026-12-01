@@ -21,10 +21,10 @@
  */
 
 :root {
-  --main-color:           __PALETTE_MAIN__;            /* header rule, themes gutter, footer */
-  --main-text-color:      __PALETTE_MAIN_TEXT__;       /* its text */
-  --secondary-color:      __PALETTE_SECONDARY__;       /* the page, the theme pages */
-  --secondary-text-color: __PALETTE_SECONDARY_TEXT__;  /* its text */
-  --contrast-color:       __PALETTE_CONTRAST__;        /* menu, theme titles, bottom banner */
-  --contrast-text-color:  __PALETTE_CONTRAST_TEXT__;   /* its text */
+  --main-color:           #1f3a5f;            /* header rule, themes gutter, footer */
+  --main-text-color:      #ffffff;       /* its text */
+  --secondary-color:      #ffffff;       /* the page, the theme pages */
+  --secondary-text-color: #1f3a5f;  /* its text */
+  --contrast-color:       #e8d8b8;        /* menu, theme titles, bottom banner */
+  --contrast-text-color:  #000000;   /* its text */
 }

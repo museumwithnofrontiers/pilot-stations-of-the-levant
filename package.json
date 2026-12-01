@@ -1,10 +1,9 @@
 {
-  "name": "__DATASET__",
+  "name": "pilot-stations-of-the-levant",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "preinstall": "node scripts/check-placeholders.js",
     "dev": "vite",
     "build": "vite build",
     "test": "vitest run",
@@ -12,10 +11,10 @@
   },
   "viewerI18n": {
     "class": "exhibition",
-    "namespace": "__SITE_NAMESPACE__"
+    "namespace": "stationsOfTheLevant"
   },
   "dependencies": {
-    "@museumwnf/__DATASET__-data": "0.0.0-REPLACE-ME",
+    "@museumwnf/pilot-stations-of-the-levant-data": "^1.0.1",
     "@museumwnf/viewer-core": "^2.24.0",
     "@museumwnf/viewer-i18n": "^6.21.0",
     "@museumwnf/viewer-layout": "^3.80.0",

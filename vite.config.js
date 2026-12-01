@@ -6,7 +6,7 @@ import { defineViewerConfig } from '@museumwnf/viewer-core/vite'
 // deps) now comes from viewer-core 1.13.1's own helper instead of being
 // hand-copied across the seven websites; only what is this site's own — the
 // base path — stays here.
-const viewerConfig = defineViewerConfig({ dataPackage: '@museumwnf/__DATASET__-data', plugins: [vue()] })
+const viewerConfig = defineViewerConfig({ dataPackage: '@museumwnf/pilot-stations-of-the-levant-data', plugins: [vue()] })
 
 export default defineConfig({
   ...viewerConfig,
