@@ -14,7 +14,7 @@
     "namespace": "stationsOfTheLevant"
   },
   "dependencies": {
-    "@museumwnf/pilot-stations-of-the-levant-data": "^1.0.1",
+    "@museumwnf/pilot-stations-of-the-levant-data": "^1.0.2",
     "@museumwnf/viewer-core": "^2.24.0",
     "@museumwnf/viewer-i18n": "^6.21.0",
     "@museumwnf/viewer-layout": "^3.80.0",
