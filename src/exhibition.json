@@ -1,1 +1,7 @@
-{}
+{
+  "legacyRoutes": false,
+  "home": { "item": "03306ff5-668c-5706-a70c-d5ed5a3886c1" },
+  "banner": { "item": "041eef68-f7a2-5c98-af3f-f7f9b3d9d976" },
+  "timeline": "site",
+  "popup": { "body": "stationsOfTheLevant.popup.body" }
+}
