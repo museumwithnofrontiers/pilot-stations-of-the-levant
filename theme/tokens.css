@@ -1,0 +1,30 @@
+/*
+ * __SITE_NAME__ — visual identity.
+ *
+ * The palette is legacy's six colours, read off the legacy exhibition's
+ * compiled stylesheet (its client took them from `VUE_APP_VO_*` variables,
+ * checked in nowhere; inventory-app#2021 read them the same way).
+ * water-in-islam's, for the scale: main #000000 / #ffffff, secondary
+ * #ffffff / #000000, contrast #a3d6d9 / #000000.
+ * The exhibition family's theme (@museumwnf/viewer-layout/dxa/exhibition.css)
+ * reads them for every surface, text and border of the site. A token of
+ * that theme set again below wins over it; every token there is, and what it
+ * does, is in node_modules/@museumwnf/viewer-layout/src/tokens.reference.css.
+ * A dark secondary ground may need the muted and caption greys set again
+ * here, as arts-in-dialogue's are.
+ *
+ * The colours are placeholders until set, and `npm install` refuses to run
+ * while one is left (scripts/check-placeholders.js): a new exhibition never
+ * ships another exhibition's colours.
+ *
+ * This file belongs to the webdesigner.
+ */
+
+:root {
+  --main-color:           __PALETTE_MAIN__;            /* header rule, themes gutter, footer */
+  --main-text-color:      __PALETTE_MAIN_TEXT__;       /* its text */
+  --secondary-color:      __PALETTE_SECONDARY__;       /* the page, the theme pages */
+  --secondary-text-color: __PALETTE_SECONDARY_TEXT__;  /* its text */
+  --contrast-color:       __PALETTE_CONTRAST__;        /* menu, theme titles, bottom banner */
+  --contrast-text-color:  __PALETTE_CONTRAST_TEXT__;   /* its text */
+}

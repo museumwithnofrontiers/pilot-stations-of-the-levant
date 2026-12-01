@@ -1,0 +1,7 @@
+/*
+ * Escape hatch: styling beyond tokens.css, this exhibition's own.
+ *
+ * The page column, the sticky header and the menu every exhibition shares are
+ * the family's (@museumwnf/viewer-layout/dxa/exhibition.css). A rule here
+ * wins over them.
+ */
