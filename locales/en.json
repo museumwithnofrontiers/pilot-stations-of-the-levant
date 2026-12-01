@@ -1,3 +1,4 @@
 {
-  "stationsOfTheLevant.credits.body": "TODO(texts): replaced by the texts PR (recipe step 5) — scripts/site-i18n extraction. Leave as-is until then."
+  "stationsOfTheLevant.credits.body": "**Pilot: Stations of the Levant** is a pilot online exhibition of Museum With No Frontiers, made in the inventory's panel to test a site built from the inventory's own records.\n\nCurated by the MWNF team.",
+  "stationsOfTheLevant.popup.body": "**Welcome to Stations of the Levant**\n\nThis is a pilot exhibition. Start with **ABOUT**, then follow the **THEMES**.\n\n*Your MWNF Team*"
 }
