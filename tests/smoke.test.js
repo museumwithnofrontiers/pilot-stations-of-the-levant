@@ -1,8 +1,8 @@
 import { describeExhibitionSmoke } from '@museumwnf/viewer-layout/dxa/testing'
 import { catalogues as sharedTexts } from '@museumwnf/viewer-i18n/exhibition'
-import manifest from '@museumwnf/__DATASET__-data'
-import partnerNames from '@museumwnf/__DATASET__-data/translations/partners.en.json'
-import dynastyNames from '@museumwnf/__DATASET__-data/translations/dynasties.en.json'
+import manifest from '@museumwnf/pilot-stations-of-the-levant-data'
+import partnerNames from '@museumwnf/pilot-stations-of-the-levant-data/translations/partners.en.json'
+import dynastyNames from '@museumwnf/pilot-stations-of-the-levant-data/translations/dynasties.en.json'
 import ownTexts from '../locales/en.json'
 import config, { noticeProjects } from '../src/dataset.config.js'
 
@@ -19,5 +19,5 @@ describeExhibitionSmoke({
   manifest,
   partnerNames,
   dynastyNames,
-  namespace: '__SITE_NAMESPACE__',
+  namespace: 'stationsOfTheLevant',
 })
